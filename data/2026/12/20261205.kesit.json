@@ -1,0 +1,77 @@
+{
+ "Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12088) (s. 3)": {
+  "dosya": "20261205-s3.pdf",
+  "ilk": 3,
+  "son": 4,
+  "isaret": [
+   [
+    0.1128,
+    0.1415,
+    0.2085,
+    0.0138
+   ],
+   [
+    0.1231,
+    0.1713,
+    0.8171,
+    0.016
+   ]
+  ]
+ },
+ "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (s. 138)": {
+  "dosya": "20261205-s138.pdf",
+  "ilk": 138,
+  "son": 140,
+  "isaret": [
+   [
+    0.0632,
+    0.0777,
+    0.8718,
+    0.017
+   ],
+   [
+    0.212,
+    0.0989,
+    0.5778,
+    0.017
+   ]
+  ]
+ },
+ "Enerji Piyasası Düzenleme Kurulunun 19/11/2026 Tarihli ve 15046, 15048-1 ve 15048-2 Sayılı Kararları (s. 145)": {
+  "dosya": "20261205-s145.pdf",
+  "ilk": 145,
+  "son": 146,
+  "isaret": [
+   [
+    0.3453,
+    0.0532,
+    0.3077,
+    0.0128
+   ],
+   [
+    0.1162,
+    0.0904,
+    0.4786,
+    0.017
+   ],
+   [
+    0.4017,
+    0.1319,
+    0.1829,
+    0.0106
+   ],
+   [
+    0.1043,
+    0.1713,
+    0.8274,
+    0.0319
+   ],
+   [
+    0.1043,
+    0.2149,
+    0.8342,
+    0.0149
+   ]
+  ]
+ }
+}

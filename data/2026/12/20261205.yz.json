@@ -1,0 +1,40 @@
+{
+ "kalemler": {
+  "Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12088) (s. 3)": {
+   "ne_getiriyor": [
+    "Çukurova Teknoloji Geliştirme Bölgesinin sınır ve koordinatları Karar ekinde yer alan kroki ile listeye göre değiştirilmiştir.",
+    "Sınır ve koordinat değişikliğine konu olan bölge, Adana ili, Sarıçam ilçesi, Balcalı Mahallesi mülki sınırları içerisinde yer almaktadır.",
+    "Bölgenin yeni sınırları, Kararın ekinde yayımlanan 1/10000 ölçekli kroki doğrultusunda düzenlenmiştir.",
+    "Alan sınırlarının tespiti ve köşe noktaları, Karar ekinde yer alan ITRF96 koordinat sistemi çizelgesine bağlanmıştır.",
+    "Teknoloji Geliştirme Bölgesinin sınırları ayrıca ED50 koordinat sistemindeki koordinat özet çizelgesi verileriyle de belirlenmiştir."
+   ],
+   "yururluk": "metinde belirtilmemiş",
+   "surum": 2
+  },
+  "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (s. 138)": {
+   "ne_getiriyor": [
+    "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliği'nin 41 inci maddesine ekleme yapılarak 14/2/2026 tarihli ve 33168 sayılı Resmî Gazete’de yayımlanan Enerji Piyasalarında ve Çevresel Piyasalarda Şeffaflığa ve Piyasa Bozucu Davranışlara İlişkin Yönetmelik hükümlerinin saklı olduğu düzenlenmiştir.",
+    "Yönetmeliğin 111 inci maddesi değiştirilerek dengeden sorumlu tarafların her bir uzlaştırma dönemindeki enerji dengesizlik miktarının (EDM) fatura dönemi bazında hesaplanmasına ilişkin formül ve formüldeki değişkenler yeniden belirlenmiştir.",
+    "Enerji dengesizlik miktarı formülü kapsamında uzlaştırmaya esas veriş/veriş-çekiş, ikili anlaşma, gün içi piyasası, vadeli elektrik piyasası, sistem alış/satış ile yük alma ve yük atma teklif miktarlarına ilişkin parametre tanımları güncellenmiştir.",
+    "Yönetmeliğin 136 ncı maddesi yürürlükten kaldırılmıştır.",
+    "Yönetmeliğin geçici 39 uncu maddesinde yer alan geçiş süresi düzenlemesindeki '1/1/2027' ibaresi '1/1/2029' olarak değiştirilmiştir.",
+    "Yönetmeliğin geçici 40 ıncı maddesinde yer alan '1/1/2027' ibareleri '1/1/2028' olarak değiştirilerek ilgili süre uzatılmıştır."
+   ],
+   "yururluk": "1 inci ve 3 üncü maddeleri 1/1/2027 tarihinde, diğer hükümleri yayımı tarihinde yürürlüğe girer. Yönetmeliğin 136 ncı maddesi 1/1/2027 tarihi itibarıyla yürürlükten kaldırılmıştır.",
+   "surum": 2
+  },
+  "Enerji Piyasası Düzenleme Kurulunun 19/11/2026 Tarihli ve 15046, 15048-1 ve 15048-2 Sayılı Kararları (s. 145)": {
+   "ne_getiriyor": [
+    "15046 sayılı Kurul Kararı kapsamında, Elektrik Piyasasında Dengeleme ve Uzlaştırma Yönetmeliğinin 111 inci maddesinin beşinci fıkrası uyarınca dengeden sorumlu grup üyesi piyasa katılımcıları için dengesizlik oranı kriteri getirilmiştir.",
+    "İlgili teklif bölgesi ve uzlaştırma dönemi bazında hesaplanan dengesizlik oranının yüzde 4,9'dan küçük veya eşit olması koşulu bağlanmıştır.",
+    "Şartın sağlanması halinde, ilgili piyasa katılımcısının bireysel enerji dengesizlik miktarının tamamının dengeden sorumlu grup içerisinde değerlendirilmesine karar verilmiştir.",
+    "15048-1 sayılı Kurul Kararı ile 13/5/2016 tarihli ve 6282-4 sayılı Kurul Kararı ile düzenlenen Organize Toptan Elektrik Piyasalarında Şeffaflığın Teminine İlişkin Usul ve Esaslar mülga edilmiştir.",
+    "15048-2 sayılı Kurul Kararı ile 11/6/2015 tarihli ve 5629-17 sayılı Kurul Kararı ile düzenlenen Organize Toptan Elektrik Piyasalarında Şeffaflığın Teminine İlişkin Raporlama Prosedürleri mülga edilmiştir."
+   ],
+   "yururluk": "Kararlar 1/1/2027 tarihinden itibaren geçerli olmak/yürürlüğe girmek üzere yayımlanmıştır. 13/5/2016 tarihli ve 6282-4 sayılı Kurul Kararı ile 11/6/2015 tarihli ve 5629-17 sayılı Kurul Kararı 1/1/2027 itibarıyla yürürlükten kaldırılmıştır.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-latest",
+ "guncelleme": "2026-12-05T03:08:28+00:00"
+}

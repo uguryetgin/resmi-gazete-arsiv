@@ -1,0 +1,141 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2009-04-14",
+   "rg_sayi": "27200",
+   "mevzuatId": "110847",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12985&MevzuatTur=7&MevzuatTertip=5",
+   "ad": "ELEKTRİK PİYASASI DENGELEME VE UZLAŞTIRMA YÖNETMELİĞİ"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "14/4/2009 tarihli ve 27200 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinin 41 inci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "birim": {
+     "madde": "41",
+     "fikra": 1
+    },
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {
+     "madde": "41",
+     "fikra": 1
+    },
+    "yeni_metin": "14/2/2026 tarihli ve 33168 sayılı Resmî Gazete’de yayımlanan Enerji Piyasalarında ve Çevresel Piyasalarda Şeffaflığa ve Piyasa Bozucu Davranışlara İlişkin Yönetmelik hükümleri saklıdır.",
+    "talimat_goster": false
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Yönetmeliğin 111 inci maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "111"
+    },
+    "coklu": true,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "111",
+     "fikra": 2
+    },
+    "yeni_metin": "(1) Bir fatura dönemi için, her bir dengeden sorumlu tarafın, her bir uzlaştırma dönemindeki enerji dengesizlik miktarı aşağıdaki formüle göre hesaplanır: (2) Birinci fıkradaki formülde geçen; EDMf,t,u “f” dengeden sorumlu tarafın, “t” teklif bölgesinde, “u” uzlaştırma dönemi için enerji dengesizlik miktarını (MWh), UEVMf,t,b,u 84 üncü madde uyarınca hesaplanan, “f” dengeden sorumlu tarafın denge sorumluluğu kapsamında yer alan ve “t” teklif bölgesinde yer alan “b” uzlaştırmaya esas veriş-çekiş biriminin, “u” uzlaştırma dönemi için Uzlaştırmaya Esas Veriş Miktarını (MWh), UEÇMf,t,b,u 84 üncü …",
+    "talimat_goster": true
+   },
+   {
+    "madde": 3,
+    "talimat": "Aynı Yönetmeliğin 136 ncı maddesi yürürlükten kaldırılmıştır.",
+    "birim": {
+     "madde": "136"
+    },
+    "coklu": false,
+    "turler": [
+     "mulga"
+    ],
+    "mulga_birim": {
+     "madde": "136"
+    },
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (eski olabilir: son değişiklik notu 19/10/2026, Bedesten'de 21/1/2025)",
+    "eski_metin": "MADDE 136 – (1) (Değişik: RG-28/5/2016-29725)3 Organize toptan elektrik piyasası faaliyetlerine ilişkin, faaliyetleri destekleyici ve öngörülebilirliği artırıcı nitelikteki veri ve bilgilerin Piyasa İşletmecisinin uhdesindeki Şeffaflık Platformunda yayımlanması esastır. Şeffaflık Platformunda yayımlanacak bilgi ve veriler, yayımlanma periyodları ve ilgili lisans sahibi tüzel kişilerin veri paylaşım yükümlülükleri Kurum tarafından hazırlanan ve Kurul tarafından onaylanarak yürürlüğe giren Organize Toptan Elektrik Piyasalarında Şeffaflığın Teminine İlişkin Usul ve Esaslar ile belirlenir. (2) …"
+   },
+   {
+    "madde": 4,
+    "talimat": "Aynı Yönetmeliğin geçici 39 uncu maddesinde yer alan “1/1/2027” ibaresi “1/1/2029” olarak değiştirilmiştir.",
+    "birim": {
+     "madde": "39",
+     "gecici": true
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "1/1/2027",
+      "yeni": "1/1/2029",
+      "birimler": [
+       {
+        "madde": "39",
+        "gecici": true
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "… tedarik şirketlerinin bir araya gelmek suretiyle oluşturdukları dengeden sorumlu gruplar için 111 inci maddenin beşinci fıkrasında yer alan dengesizlik oranı, 1/1/2027 tarihine kadar yüzde yüz olarak uygulanır.…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": false
+   },
+   {
+    "madde": 5,
+    "talimat": "Aynı Yönetmeliğin geçici 40 ıncı maddesinde yer alan “1/1/2027” ibareleri “1/1/2028” olarak değiştirilmiştir.",
+    "birim": {
+     "madde": "40",
+     "gecici": true
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "1/1/2027",
+      "yeni": "1/1/2028",
+      "birimler": [
+       {
+        "madde": "40",
+        "gecici": true
+       }
+      ],
+      "cogul": true,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "…mında dengeleme güç piyasasında on beş dakikalık uzlaştırma dönemi için gerekli altyapı hazırlıkları sistem işletmecisi ve piyasa işletmecisi tarafından en geç 1/1/2027 tarihine kadar tamamlanır. Bu kapsamda söz konusu fıkraya ilişkin uygulamalar 1/1/2027 tarihine kadar başlatılmaz. Termik kaynaklı ünitelerin yük değişim eğril…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": false
+   },
+   {
+    "madde": 6,
+    "talimat": "Bu Yönetmeliğin; a) 1 inci ve 3 üncü maddeleri 1/1/2027 tarihinde, b) Diğer hükümleri yayımı tarihinde, yürürlüğe girer.",
+    "birim": {
+     "madde": "3"
+    },
+    "coklu": true,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 138,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliği",
+  "ocr": true,
+  "kesilen": 0
+ }
+]
