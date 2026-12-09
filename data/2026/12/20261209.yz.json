@@ -1,0 +1,18 @@
+{
+ "kalemler": {
+  "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması (s. 1)": {
+   "ne_getiriyor": [
+    "Uluslararası İmar ve Kalkınma Bankası, Türkiye'nin deprem riski yüksek dokuz ilindeki seçili üniversite hastanelerinde sismik dayanıklılık ve acil durum hazırlığını artıracak projenin hazırlık faaliyetleri için 3.000.000 ABD dolarını aşmayan tutarda hibe sağlamaktadır.",
+    "Hibe kapsamında; hastane hizmet planları, asgari tasarım standartlarına uygun mimari konseptler, afet ve iklim dayanıklılığı incelemeleri, maliyet-fayda analizleri, ihale ve çevresel dokümanların hazırlanması ile Proje Uygulama Biriminin kapasitesinin güçlendirilmesine yönelik teknik yardım faaliyetleri yürütülecektir.",
+    "Faaliyetlerin genel uygulama sorumluluğu Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğü bünyesindeki Uygulama Birimine verilmiş olup faaliyetlerin Çevresel ve Sosyal Standartlar ile 1 Nisan 2026 tarihli Taahhüt Planına uygun yürütülmesi zorunlu kılınmıştır.",
+    "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı bir şikâyet mekanizması kurup işletecek, önemli kaza ve olayları derhal bildirecek ve her takvim yarıyılının bitiminden itibaren en geç kırk beş gün içinde Banka'ya Faaliyet Raporu sunacaktır.",
+    "3.000.000 ABD doları tutarındaki hibe; mallar, danışmanlık ve danışmanlık dışı hizmetler, işletme giderleri ve eğitim harcamalarının vergiler dahil yüzde 100'ünü finanse edecek, anlaşma imza tarihinden önce yapılan harcamalar için çekiş yapılamayacaktır.",
+    "Anlaşma tarihinden itibaren dokuz ay içinde çekiş yapılmaması veya müteakip kredi anlaşmasının altı aydan uzun süredir yürürlükte bulunması durumunda Banka, kullanılmayan hibe tutarını iptal edebilecektir."
+   ],
+   "yururluk": "Banka'nın gerekli onay kanıtlarını kabul ettiğine ilişkin bildirimi Alıcı'ya gönderdiği tarihte yürürlüğe girer (Alıcı açısından Resmî Gazete'de yayımlandığı tarihte, Banka açısından ise imzalandığı tarihte bağlayıcıdır); 120 gün içinde yürürlüğe girmezse fesholur; kapanış tarihi 31 Temmuz 2027'dir.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-latest",
+ "guncelleme": "2026-12-09T06:05:56+00:00"
+}
