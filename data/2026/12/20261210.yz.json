@@ -1,0 +1,19 @@
+{
+ "kalemler": {
+  "2022 Yılı Türkiye İçin Yıllık Eylem Planına Yönelik Finansman Anlaşmasına I No'lu Zeyilnamenin Onaylanması Hakkında Karar (Karar Sayısı: 12106) (s. 7)": {
+   "ne_getiriyor": [
+    "2022 Yılı Türkiye İçin Yıllık Eylem Planına Yönelik Finansman Anlaşmasına I No'lu Zeyilname onaylanmıştır.",
+    "Programın toplam tahmini maliyeti 191.543.335 Avro, azami Birlik katkısı ise 142.988.000 Avro olarak belirlenmiştir.",
+    "Finansman Anlaşması'nın icra dönemi akdedilmesinden itibaren 15 yıl, operasyonel uygulama dönemi ise 12 yıldır.",
+    "Eylem 7, yenilenmiş AB stratejik önceliklerini yansıtacak şekilde 'Bağlantısallıkta Avrupa Yatırım Ortaklığı (EPIC)' olarak değiştirilmiştir.",
+    "EPIC programı; ulaştırma, enerji ve dijital altyapı yatırımlarını desteklemek amacıyla Türkiye'yi de kapsayacak şekilde genişletilmiştir.",
+    "Gelir Vergisi Kanununun 94 üncü maddesi ile Kurumlar Vergisi Kanununun 30 uncu maddesi kapsamında vergi kesintisi yapılacak ülkelerde yerleşik olanlara yapılan ödemeler üzerinden kesinti oranları; emsaline uygun mallar için %0, iştirak hisseleri için %0, diğer ödemeler için %30 olarak belirlenmiştir.",
+    "Yurtdışındaki finans kuruluşlarından temin edilen borçlanmalara ilişkin ana para, faiz ve kâr payı ödemeleri ile sigorta ve reasürans ödemelerinden vergi kesintisi yapılmaz."
+   ],
+   "yururluk": "Zeyilname, Komisyonun IPA III faydalanıcısından iç usullerin tamamlandığına dair bildirimi aldığı tarihte yürürlüğe girer; vergi kesintisi oranlarını belirleyen 12107 sayılı Karar ise yayımı tarihini izleyen ayın başında yürürlüğe girer.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-lite-latest",
+ "guncelleme": "2026-12-10T10:01:39+00:00"
+}
