@@ -1,0 +1,19 @@
+{
+ "kalemler": {
+  "Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve ISILI, 15114 ve 15115 Sayılı Kararları (s. 269)": {
+   "ne_getiriyor": [
+    "Doğal gaz piyasasında faaliyet gösteren şirketlerin 2027 yılı asgari sermaye miktarları %27,83 yeniden değerleme oranı uygulanarak ithalat ve toptan satış için 113.843.092 TL, depolama, iletim ve sıvılaştırma lisansları için 570.267.559 TL olarak belirlenmiştir.",
+    "Doğal gazda CNG satış, CNG iletim ve dağıtım ile OtoCNG lisansları için asgari sermaye tutarı 11.384.320 TL, OtoLNG için 21.043.083 TL, ihracat için 59.972.769 TL ve iletim (LNG) için 28.618.596 TL şeklinde tespit edilmiştir.",
+    "EPDK'nın 15114 sayılı Kararı ile Enerya Erzincan Gaz Dağıtım A.Ş.'nin 2022-2026 dönemi perakende satış tarifesi yatırım tavanları revize edilmiş; 2026 yılı tavanı 6.558.303 TL ve ilave yatırım tavanı 13.281.564 TL olarak kararlaştırılmıştır.",
+    "EPDK'nın 15115 sayılı Kararı ile şehit yakınları, gaziler ile dul ve yetim aylığı alanların indirimli mesken alt abone grubuna dahil olabilmesi için SGK hak sahipliği veya durum bildirim belgesi ibraz etmeleri zorunlu tutulmuştur.",
+    "İndirimli tarifeden yararlanacak Şehit Aileleri ve Muharip/Malul Gaziler mesken alt abone grubundaki hak sahiplerinin bu abonelik avantajından yalnızca sürekli ikamet ettikleri tek bir mesken için yararlanabileceği hükme bağlanmıştır.",
+    "Danıştay Yedinci Dairesi, limited şirketin ödenmeyen amme borçları nedeniyle şirket ortağı hakkında takip yapılabilmesi için amme alacağının öncelikle şirket nezdinde usulüne uygun tebliğ edilerek kesinleştirildiğinin mahkemece araştırılmasının zorunlu olduğuna hükmetmiştir.",
+    "Danıştay, borçlu şirket adına düzenlenen ödeme emirlerinin usulüne uygun tebliğ edilip edilmediği araştırılmaksızın ve takip yollarının tüketildiği varsayılarak davanın reddedilmesini hukuka aykırı bularak yerel mahkeme kararını hükmün sonuçlarına etkili olmamak üzere kanun yararına bozmuştur."
+   ],
+   "yururluk": "EPDK'nın 15114 ve 15115 sayılı Kararları yayımı tarihinde yürürlüğe girer; asgari sermaye miktarları 2027 yılı için uygulanır. Danıştay kararı 30/09/2026 tarihinde oybirliğiyle kesin olarak verilmiştir.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-latest",
+ "guncelleme": "2026-12-11T22:05:04+00:00"
+}
