@@ -1,0 +1,174 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2007-07-14",
+   "rg_sayi": "26582",
+   "mevzuatId": "111595",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11444&MevzuatTur=7&MevzuatTertip=5",
+   "ad": "KARAYOLLARI MOTORLU ARAÇLAR ZORUNLU MALİ SORUMLULUK SİGORTASINDA TARİFE UYGULAMA ESASLARI HAKKINDA YÖNETMELİK"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "14/7/2007 tarihli ve 26582 sayılı Resmi Gazete”de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmeliğin 4 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+    "birim": {
+     "madde": "4"
+    },
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {
+     "madde": "4"
+    },
+    "yeni_metin": "(11) Kurum, ilgili mevzuat kapsamında sürücü takip ve analiz sistemi bulunan araçlar için bu Yönetmelikte düzenlenen oranlara ek olarak 9020'ye kadar indirim uygulaması getirebilir.",
+    "talimat_goster": false
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Yönetmeliğin geçici 9 uncu maddesine aşağıdaki fıkra eklenmiştir.",
+    "birim": {
+     "madde": "9",
+     "gecici": true
+    },
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {
+     "madde": "9",
+     "gecici": true
+    },
+    "yeni_metin": "(2) Birinci fıkra kapsamında acente komisyonu olarak tahakkuk ettirilecek tutar, bu Yönetmeliğin geçici 11 inci maddesinin beşinci fıkrası ile Ek-4*ünün 2 nci maddesinin ikinci fıkrasının (a) bendi uyarınca hesaplanacak olan tutardan fazla olamaz.",
+    "talimat_goster": false
+   },
+   {
+    "madde": 3,
+    "talimat": "Aynı Yönetmeliğin geçici 11 inci maddesinin ikinci fıkrasında yer alan “ulaştırma araçlarının yedek” ibaresi “ulaşım araçlarının” şeklinde, “araçlar” ibaresi “taşıtlar” şeklinde, “ulaştırma” ibaresi “ulaşım” şeklinde değiştirilmiş, aynı maddenin ondördüncü fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "birim": {
+     "madde": "11",
+     "gecici": true,
+     "fikra": 2
+    },
+    "coklu": false,
+    "turler": [
+     "ibare",
+     "yeniden",
+     "ekleme"
+    ],
+    "ibareler": [
+     {
+      "eski": "ulaştırma araçlarının yedek",
+      "yeni": "ulaşım araçlarının",
+      "birimler": [
+       {
+        "madde": "11",
+        "gecici": true,
+        "fikra": 2
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "…venlik Bakanlığı tarafından açıklanan asgari ücret artış oranı, %30 ağırlık ile Türkiye İstatistik Kurumu (TÜİK) tarafından açıklanan harcama endeksi - kişisel ulaştırma araçlarının yedek parça ve aksesuarları fiyat artış oranı, %15 ağırlık ile TÜİK tarafından açıklanan harcama endeksi - motorlu araçlar fiyat artış oranı ve %10 ağırlık ile TÜİK …",
+      "kaynaktaki": null
+     },
+     {
+      "eski": "araçlar",
+      "yeni": "taşıtlar",
+      "birimler": [
+       {
+        "madde": "11",
+        "gecici": true,
+        "fikra": 2
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "…cama endeksi - kişisel ulaştırma araçlarının yedek parça ve aksesuarları fiyat artış oranı, %15 ağırlık ile TÜİK tarafından açıklanan harcama endeksi - motorlu araçlar fiyat artış oranı ve %10 ağırlık ile TÜİK tarafından açıklanan harcama endeksi - kişisel ulaştırma araçlarının bakım ve onarımı fiyat artış oranı dikkate alını…",
+      "kaynaktaki": null
+     },
+     {
+      "eski": "ulaştırma",
+      "yeni": "ulaşım",
+      "birimler": [
+       {
+        "madde": "11",
+        "gecici": true,
+        "fikra": 2
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "belirsiz": true
+     }
+    ],
+    "yeniden_birim": {
+     "madde": "11",
+     "gecici": true,
+     "fikra": 14,
+     "cumle": 2
+    },
+    "ekleme_birim": {
+     "madde": "11",
+     "gecici": true,
+     "fikra": 14,
+     "cumle": 2
+    },
+    "yeni_metin": "En az üç sigorta süresince 8. basamakta bulunan işletenler için ilk maddi tazminat ödemesi bakımından müteakip sigorta sözleşmesinde bu Yönetmeliğin 5 inci maddesinin üçüncü fıkrası kapsamında prim artırımı uygulanmaz.” “(18) Motorlu bisiklet araç grubuna, bu madde uyarınca motosiklet araç grubu için belirlenen azami primler 9040 indirimli olarak uygulanır.",
+    "talimat_goster": true,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin); 2. cümle kaynakta ayrılamadı, geçici 11. madde, 14. fıkra gösteriliyor",
+    "eski_metin": "(14) (Ek:RG-4/4/2023-32153)(17) En az beş sigorta süresi boyunca 7. basamakta bulunan işletenler için sigorta sözleşme süresi içinde herhangi bir tazminat ödemesi yapılmaması durumunda müteakip sigorta sözleşmesinde 8. basamak uygulanır. 1. basamakta bulunan işletenler için sigorta süresi içinde üç ve daha fazla trafik kazasından kaynaklanan tazminat ödemesi yapılması halinde müteakip sigorta sözleşmesinde 0. basamak uygulanır."
+   },
+   {
+    "madde": 4,
+    "talimat": "Aynı Yönetmeliğin ekinde yer alan Tablo 13 ve Tablo 14 ekteki şekilde değiştirilmiş, aynı eke Tablo 20'den sonra gelmek üzere ekteki tablolar eklenmiş ve mevcut Tablo 20”den sonra gelen “Tablo 9, 10/A, 11, 15, 17 ve 19 için dipnotlar:” ibaresi “Tablo 9, 10/A, 11,15, 17, 19 ve 21 için dipnotlar:” şeklinde değiştirilmiştir.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "ibare",
+     "ekleme"
+    ],
+    "ibareler": [
+     {
+      "eski": "Tablo 9, 10/A, 11, 15, 17 ve 19 için dipnotlar:",
+      "yeni": "Tablo 9, 10/A, 11,15, 17, 19 ve 21 için dipnotlar:",
+      "birimler": [
+       {}
+      ],
+      "cogul": false
+     }
+    ],
+    "ekleme_birim": {},
+    "talimat_goster": true
+   },
+   {
+    "madde": 5,
+    "talimat": "Aynı Yönetmeliğin Ek-3/B'si ekteki şekilde değiştirilmiştir.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 6,
+    "talimat": "Bu Yönetmeliğin; a) 3 üncü, 4 üncü ve 5 inci maddeleri 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.",
+    "birim": {
+     "madde": "5"
+    },
+    "coklu": true,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 2,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelik",
+  "ocr": true,
+  "kesilen": 0
+ }
+]
