@@ -1,0 +1,157 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2014-12-25",
+   "rg_sayi": "29216",
+   "mevzuatId": "107607",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20334&MevzuatTur=7&MevzuatTertip=5",
+   "ad": "4749 SAYILI KANUN KAPSAMINDA DIŞ FİNANSMAN SAĞLANMASINA İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "25/12/2014 tarihli ve 29216 sayılı Resmi Gazete'de yayımlanan 4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 6 ncı maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "6",
+     "fikra": 3
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "6",
+     "fikra": 3
+    },
+    "yeni_metin": "(3) Sağlanacak dış finansman ile ticari sözleşmenin aynı para biriminden olması esastır. Ancak resmi finansman fonları, uluslararası ve bölgesel kuruluşlardan temin edilen dış finansman, geçmiş dönemde gerçekleştirilen harcamaların ve ödemelerin finanse edilmesi amacıyla herhangi bir dış finansman kaynağından sağlanan dış finansmanın bu amaçla kullanılan kısmı ile dış finansman tutarına dahil edilen ihracat kredisi sigorta primleri ticari sözleşme para biriminden farklı olabilir.",
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+    "eski_metin": "(3) Sağlanacak dış finansman ile ticari sözleşmenin aynı para biriminden olması esastır. Ancak resmi finansman fonları, uluslararası ve bölgesel kuruluşlardan temin edilen dış finansman ile dış finansman tutarına dahil edilen ihracat kredisi sigorta primleri ticari sözleşme para biriminden farklı olabilir.",
+    "fark": [
+     [
+      "dış finansman",
+      "dış finansman, geçmiş dönemde gerçekleştirilen harcamaların ve ödemelerin finanse edilmesi amacıyla herhangi bir dış finansman kaynağından sağlanan dış …"
+     ]
+    ],
+    "fark_ocr": true
+   }
+  ],
+  "baslik": "4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 2,
+  "alan": "Ekonomi ve Finans",
+  "temel_baslik": "4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+  "ocr": true,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2007-07-14",
+   "rg_sayi": "26582",
+   "mevzuatId": "111597",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11443&MevzuatTur=7&MevzuatTertip=5",
+   "ad": "SİGORTA VE REASÜRANS ŞİRKETLERİ İLE EMEKLİLİK ŞİRKETLERİNİN FİNANSAL RAPORLAMALARI HAKKINDA YÖNETMELİK"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "14/7/2007 tarihli ve 26582 sayılı Resmi Gazete'de yayımlanan Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmeliğin geçici | inci maddesinin birinci fıkrasında yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde degiştirilmiştir.",
+    "birim": {
+     "fikra": 1
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "1/1/2027",
+      "yeni": "1/1/2028",
+      "birimler": [
+       {
+        "fikra": 1
+       }
+      ],
+      "cogul": false
+     }
+    ],
+    "talimat_goster": false
+   }
+  ],
+  "baslik": "Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 12,
+  "alan": "Ekonomi ve Finans",
+  "temel_baslik": "Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelik",
+  "ocr": true,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2023-10-01",
+   "rg_sayi": "32326",
+   "mevzuatId": "350827",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=45006&MevzuatTur=9&MevzuatTertip=5",
+   "ad": "SİGORTA VE REASÜRANS İLE EMEKLİLİK ŞİRKETLERİNİN FİNANSAL TABLOLARININ SUNUMU HAKKINDA TEBLİĞ"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "1/10/2023 tarihli ve 32326 sayılı Resmi Gazete'de yayımlanan Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğin geçici Il inci maddesinin birinci fıkrasında yer alan “2027” ibaresi “2028” şeklinde değiştirilmiştir.",
+    "birim": {
+     "fikra": 1
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "2027",
+      "yeni": "2028",
+      "birimler": [
+       {
+        "fikra": 1
+       }
+      ],
+      "cogul": false
+     }
+    ],
+    "talimat_goster": false
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Tebliğin 12 nci maddesinin birinci fıkrasında yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.",
+    "birim": {
+     "madde": "12",
+     "fikra": 1
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "1/1/2027",
+      "yeni": "1/1/2028",
+      "birimler": [
+       {
+        "madde": "12",
+        "fikra": 1
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "(1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": false
+   }
+  ],
+  "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ,",
+  "sayfa": 16,
+  "alan": "Ekonomi ve Finans",
+  "temel_baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğ",
+  "ocr": true,
+  "kesilen": 0
+ }
+]

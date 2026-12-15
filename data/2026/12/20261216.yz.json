@@ -1,0 +1,39 @@
+{
+ "kalemler": {
+  "4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik (s. 2)": {
+   "ne_getiriyor": [
+    "25/12/2014 tarihli ve 29216 sayılı Resmî Gazete'de yayımlanan Yönetmeliğin 6 ncı maddesinin üçüncü fıkrası değiştirilmiştir.",
+    "Sağlanacak dış finansman ile ticari sözleşmenin aynı para biriminden olması esas getirilmiştir.",
+    "Resmi finansman fonları, uluslararası ve bölgesel kuruluşlardan temin edilen dış finansmanda farklı para birimi istisnası tanınmıştır.",
+    "Geçmiş dönemde gerçekleştirilen harcama ve ödemelerin finansmanı amacıyla sağlanan dış finansmanın bu amaçla kullanılan kısmı ticari sözleşme para biriminden farklı olabilecektir.",
+    "Dış finansman tutarına dâhil edilen ihracat kredisi sigorta primlerinin de ticari sözleşme para biriminden farklı olabilmesi istisnası getirilmiştir."
+   ],
+   "yururluk": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "surum": 2
+  },
+  "Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik (s. 12)": {
+   "ne_getiriyor": [
+    "Düzenleme, sigorta ve reasürans şirketleri ile emeklilik şirketlerinin finansal raporlamalarına ilişkin geçiş hükümlerini kapsamaktadır.",
+    "14/7/2007 tarihli ve 26582 sayılı Resmî Gazete'de yayımlanan Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelik üzerinde değişiklik yapılmıştır.",
+    "Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan süreye ilişkin hüküm tadil edilmiştir.",
+    "İlgili fıkrada yer alan '1/1/2027' ibaresi '1/1/2028' şeklinde değiştirilmiştir.",
+    "Böylece söz konusu geçici madde kapsamındaki tarih sınırı '1/1/2027' yerine '1/1/2028' olarak uygulanacaktır."
+   ],
+   "yururluk": "Yayımı tarihinde yürürlüğe girer.",
+   "surum": 2
+  },
+  "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ, (s. 16)": {
+   "ne_getiriyor": [
+    "Değişiklik, 1/10/2023 tarihli ve 32326 sayılı Resmî Gazete'de yayımlanan Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğ'i kapsamaktadır.",
+    "Düzenleme ile sigorta ve reasürans şirketleri ile emeklilik şirketlerinin finansal tablolarının sunumuna ilişkin Tebliğ hükümlerindeki tarihler değiştirilmiştir.",
+    "Tebliğin geçici 1 inci maddesinin birinci fıkrasında yer alan '2027' ibaresi '2028' şeklinde değiştirilmiştir.",
+    "Geçici 1 inci maddenin birinci fıkrasındaki düzenlemenin süresi '2027' yılından '2028' yılına uzatılmıştır.",
+    "Tebliğin 12 nci maddesinin birinci fıkrasında yer alan '1/1/2027' tarihi '1/1/2028' olarak değiştirilmiştir."
+   ],
+   "yururluk": "Yayımı tarihinde yürürlüğe girer.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-latest",
+ "guncelleme": "2026-12-15T22:14:58+00:00"
+}
