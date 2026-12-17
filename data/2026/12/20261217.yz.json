@@ -1,0 +1,17 @@
+{
+ "kalemler": {
+  "Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti (s. 8)": {
+   "ne_getiriyor": [
+    "Vadesine en çok 3 ay kalan senetler karşılığında yapılacak reeskont işlemlerinde uygulanacak iskonto faiz oranı yıllık yüzde 36,75 olarak tespit edilmiştir.",
+    "Vadesine en çok 3 ay kalan senetler karşılığında yapılacak avans işlemlerinde uygulanacak faiz oranı yıllık yüzde 37,75 olarak belirlenmiştir.",
+    "7518 sayılı Kanun ile 6362 sayılı Sermaye Piyasası Kanunu'na eklenen 35/B ve 35/C maddelerindeki muhtelif hükümlerin iptali istemiyle Anayasa Mahkemesinde dava açılmıştır.",
+    "6362 sayılı Kanun'un 99. maddesinde yapılan internet yayınlarına ilişkin içeriğin çıkarılması ve erişimin engellenmesi yetkisi ile 99/A maddesinin (3) numaralı fıkrası dava konusu yapılmıştır.",
+    "6362 sayılı Kanun'un 99/B, 101, 110/A ve 110/B maddelerinde geçen 'mensupları' ibareleri ile eklenen ilgili fıkraların iptali talep edilmiştir."
+   ],
+   "yururluk": "Reeskont ve avans faiz oranları yayımı tarihinde yürürlüğe girer; AYM karar metninin yürürlüğüne dair bilgi metinde yer almamaktadır.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-latest",
+ "guncelleme": "2026-12-17T02:01:40+00:00"
+}
