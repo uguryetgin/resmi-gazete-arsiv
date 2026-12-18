@@ -1,0 +1,183 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2020-10-31",
+   "rg_sayi": "31290",
+   "mevzuatId": "107201",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34971&MevzuatTur=9&MevzuatTertip=5",
+   "ad": "KREDİ KARTI İŞLEMLERİNDE UYGULANACAK AZAMİ FAİZ ORANLARI HAKKINDA TEBLİĞ (SAYI: 2020/16)"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "31/10/2020 tarihli ve 31290 sayılı Resmi Gazete'de yayımlanan Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16Y'in 4 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “otuz bin” ibaresi “kırk bin” şeklinde, (b) bendinde yer alan “otuz bin Türk lirası ile yüz seksen bin Türk lirası” ibaresi “kırk bin Türk lirası ile iki yüz bin Türk lirası” şeklinde, (c) bendinde yer alan “yüz seksen bin” ibaresi “iki yüz bin” şeklinde değiştirilmiştir.",
+    "birim": {
+     "madde": "4",
+     "fikra": 1,
+     "bent": "a"
+    },
+    "coklu": true,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "otuz bin",
+      "yeni": "kırk bin",
+      "birimler": [
+       {
+        "madde": "4",
+        "fikra": 1,
+        "bent": "a"
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "a) Dönem borcu otuz bin Türk lirasının altında olan kredi kartları için 14,…",
+      "kaynaktaki": null
+     },
+     {
+      "eski": "otuz bin Türk lirası ile yüz seksen bin Türk lirası",
+      "yeni": "kırk bin Türk lirası ile iki yüz bin Türk lirası",
+      "birimler": [
+       {
+        "madde": "4",
+        "fikra": 1,
+        "bent": "b"
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "b) Dönem borcu otuz bin Türk lirası ile yüz seksen bin Türk lirası arasında olan kredi kartları için 64,…",
+      "kaynaktaki": null
+     },
+     {
+      "eski": "yüz seksen bin",
+      "yeni": "iki yüz bin",
+      "birimler": [
+       {
+        "madde": "4",
+        "fikra": 1,
+        "bent": "c"
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "c) Dönem borcu yüz seksen bin Türk lirasının üzerinde olan kredi kartları için 114, baz puan eklenerek belirlenir.…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Tebliğin geçici 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "birim": {
+     "madde": "5",
+     "gecici": true
+    },
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {
+     "madde": "5",
+     "gecici": true
+    },
+    "yeni_metin": "(4) 17/12/2026 tarihli ve 11619 sayılı Bankacılık Düzenleme ve Denetleme Kurulu Kararının | inci maddesi uyarınca kredi kartı borçlarının yapılandırılması halinde uygulanacak aylık akdi faiz oranı, Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4) ile belirlenen usul ve esaslar çerçevesinde hesaplanarak ilan edilen ve 1/12/2026 ile 31/12/2026 tarihleri arasında geçerli olan aylık referans oranı aşamaz. Söz konusu işlemlerde uygulanacak aylık azami gecikme faiz oranı ise bu Tebliğin 5 inci maddesi kapsamında belirlenen en yüksek …",
+    "talimat_goster": false
+   },
+   {
+    "madde": 3,
+    "talimat": "Bu Tebliğin; a) | inci maddesi 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.",
+    "birim": {},
+    "coklu": true,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)'de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)",
+  "sayfa": 24,
+  "alan": "Ekonomi ve Finans",
+  "temel_baslik": "Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)",
+  "ocr": true,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2020-03-07",
+   "rg_sayi": "31061",
+   "mevzuatId": "107472",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34343&MevzuatTur=9&MevzuatTertip=5",
+   "ad": "FİNANSAL TÜKETİCİLERDEN ALINACAK ÜCRETLERE İLİŞKİN USÛL VE ESASLAR HAKKINDA TEBLİĞ (SAYI: 2020/7)"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "7/3/2020 tarihli ve 31061 sayılı Resmi Gazete'de yayımlanan Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usül ve Esaslar Hakkında Tebliğ (Sayı: 2020/7Y'in 7 nci maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "7",
+     "fikra": 1,
+     "cumle": 1
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "7",
+     "fikra": 1,
+     "cumle": 1
+    },
+    "yeni_metin": "Bu Tebliğdeki parasal sınırlar ve azami ücretler her yıl aralık ayında, Merkez Bankasının bir sonraki yıla ilişkin enflasyon hedefleri de dikkate alınarak Merkez Bankasınca belirlenir ve takip eden yılın ilk gününden geçerli olmak üzere internet sitesinde ilan edilir.",
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin); 1. cümle kaynakta ayrılamadı, 7. madde, 1. fıkra gösteriliyor",
+    "eski_metin": "(1) (Değişik cümle:RG-22/12/2023-32407)(4) Bu Tebliğdeki parasal sınırlar ve azami ücretler her yıl, Türkiye İstatistik Kurumunca bir önceki yıl sonu itibarıyla açıklanan yıllık tüketici fiyat endeksi artış oranında Merkez Bankasınca artırılarak bahse konu oranın açıklanmasını takip eden ilk iş günü bankalara bildirilir. Kuruluşlar sözleşmede belirledikleri ücretlere ilişkin artışları, artış uygulanmaya başlanmadan en az otuz gün önce finansal tüketiciye yazılı olarak veya kalıcı veri saklayıcısı yoluyla veya kaydı tutulan telefon vasıtasıyla bildirmek zorundadır. Bu bildirim üzerine finansal …"
+   }
+  ],
+  "baslik": "Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usül ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)'de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)",
+  "sayfa": 24,
+  "alan": "Ekonomi ve Finans",
+  "temel_baslik": "Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usül ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)",
+  "ocr": true,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2020-03-07",
+   "rg_sayi": "31061",
+   "bulunamadi": true
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "7/3/2020 tarihli ve 31061 sayılı Resmi Gazete'de yayımlanan Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usül ve Esaslar Hakkında Tebliğ (Sayı: 2020/7Y'in 7 nci maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "7",
+     "fikra": 1,
+     "cumle": 1
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "7",
+     "fikra": 1,
+     "cumle": 1
+    },
+    "yeni_metin": "Bu Tebliğdeki parasal sınırlar ve azami ücretler her yıl aralık ayında, Merkez Bankasının bir sonraki yıla ilişkin enflasyon hedefleri de dikkate alınarak Merkez Bankasınca belirlenir ve takip eden yılın ilk gününden geçerli olmak üzere internet sitesinde ilan edilir.",
+    "talimat_goster": false,
+    "onceki_kaynak": "değiştirilen mevzuat kaynaklarda bulunamadı"
+   }
+  ],
+  "baslik": "Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)'de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)",
+  "sayfa": 24,
+  "alan": "Ekonomi ve Finans",
+  "temel_baslik": "Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)",
+  "ocr": true,
+  "kesilen": 0
+ }
+]
