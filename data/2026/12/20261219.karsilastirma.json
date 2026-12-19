@@ -1,0 +1,65 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2017-11-26",
+   "rg_sayi": "30252",
+   "mevzuatId": "106201",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24112&MevzuatTur=7&MevzuatTertip=5",
+   "ad": "ELEKTRİK PİYASASI YAN HİZMETLER YÖNETMELİĞİ"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "26/11/2017 tarihli ve 30252 sayılı Resmi Gazete'de yayımlanan Elektrik Piyasası Yan Hizmetler Yönetmeliğinin 3 1/E maddesinin üçüncü fırkası aşağıdaki şekilde degiştirilmiştir.",
+    "birim": {
+     "madde": "1/E"
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "1/E"
+    },
+    "yeni_metin": "(3) Toplayıcılara kritik ayları takip eden fatura dönemlerinde talep tarafı katılımı hizmeti kapsamında yapılacak ödemeler, aylık kapasite bedeli ile aktivasyon talimatı alıp yerine getirilmesi halinde oluşan aktivasyon bedelinin toplamından oluşur ve aşağıdaki formüller uyarınca hesaplanır: TTKÖT;, — (KBÖT,/ Xx (1 - >) 4 ABÖT;, KBÖT;, - (0TKKM,,.. XTTKKB,f.) Xx h/(KAS)) *(n x(TTKKM;ş, XTTKKB,,, X (ATS)) ABÖT,p — (S3 (TTKAYM,p, X TTKAB; 5) 4 (TTKTMip, X AFLxk)",
+    "talimat_goster": false,
+    "onceki_kaynak": "hedef birim kaynaklarda bulunamadı"
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “31/12/2026” ibaresi “1/1/2028” olarak değiştirilmiştir.",
+    "birim": {
+     "madde": "11",
+     "gecici": true
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "31/12/2026",
+      "yeni": "1/1/2028",
+      "birimler": [
+       {
+        "madde": "11",
+        "gecici": true
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "…), (b) ve (c) bentleri ile 21 inci maddenin birinci fıkrasının (a) bendine eklenen cümleler ve ibare kapsamındaki gerekli altyapı hazırlıkları TEİAŞ tarafından 31/12/2026 tarihine kadar tamamlanır. Yan hizmet performans testlerinin TEİAŞ tarafından gerçekleştirilmesi…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": false
+   }
+  ],
+  "baslik": "Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 14,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Elektrik Piyasası Yan Hizmetler Yönetmeliği",
+  "ocr": true,
+  "kesilen": 0
+ }
+]
