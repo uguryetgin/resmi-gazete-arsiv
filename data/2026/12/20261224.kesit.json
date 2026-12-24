@@ -1,0 +1,52 @@
+{
+ "Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/436) (s. 17)": {
+  "dosya": "20261224-s17.pdf",
+  "ilk": 17,
+  "son": 18,
+  "isaret": []
+ },
+ "Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (s. 26)": {
+  "dosya": "20261224-s26.pdf",
+  "ilk": 26,
+  "son": 27,
+  "isaret": [
+   [
+    0.1009,
+    0.5617,
+    0.7966,
+    0.017
+   ],
+   [
+    0.212,
+    0.5936,
+    0.5778,
+    0.017
+   ]
+  ]
+ },
+ "Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ (No: MSÜGGM – 2026/1) (s. 31)": {
+  "dosya": "20261224-s31.pdf",
+  "ilk": 31,
+  "son": 34,
+  "isaret": [
+   [
+    0.2222,
+    0.1404,
+    0.5538,
+    0.016
+   ],
+   [
+    0.2376,
+    0.1702,
+    0.5231,
+    0.0138
+   ],
+   [
+    0.3094,
+    0.2011,
+    0.3795,
+    0.017
+   ]
+  ]
+ }
+}

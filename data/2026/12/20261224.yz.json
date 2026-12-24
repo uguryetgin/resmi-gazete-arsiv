@@ -1,0 +1,44 @@
+{
+ "kalemler": {
+  "Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/436) (s. 17)": {
+   "ne_getiriyor": [
+    "3 sayılı Cumhurbaşkanlığı Kararnamesinin 2, 3 ve 4 üncü maddeleri gereğince Hazine ve Maliye Bakanlığında atama ve görevden alma işlemleri gerçekleştirilmiştir.",
+    "Finansal Piyasalar ve Kambiyo Genel Müdürü Deniz YILMAZ görevden alınmıştır.",
+    "Finansal Piyasalar ve Kambiyo Genel Müdürlüğüne, aynı yer Genel Müdür Yardımcısı Serdar ÜLKER atanmıştır.",
+    "Teftiş Başkanlığına Hakan İNCE atanmıştır.",
+    "Bilgi Teknolojileri Genel Müdürlüğüne Serdar HALICI atanmıştır.",
+    "Personel Genel Müdür Yardımcılığına Arif DOĞRUYOL atanmıştır.",
+    "Kamu Mali Yönetim ve Dönüşüm Genel Müdür Yardımcılığına Engin BİTER atanmıştır."
+   ],
+   "yururluk": "23 Aralık 2026",
+   "surum": 2
+  },
+  "Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (s. 26)": {
+   "ne_getiriyor": [
+    "23/11/2023 tarihli ve 32378 sayılı Resmî Gazete’de yayımlanan Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğine Geçici Madde 3 eklenmiştir.",
+    "Düzenleme, geçici maddenin yayımı tarihi itibarıyla kullanımda olan elektrik sayaçlarını kapsamaktadır.",
+    "Kapsama, 1/1/2016 ile 31/12/2016 tarihleri arasında piyasaya arz edilmiş veya son muayenesi bu tarihler arasında gerçekleştirilmiş olan elektrik sayaçları dahil edilmiştir.",
+    "Belirtilen sayaçların muayenelerinin 31/12/2027 tarihine kadar yaptırılması zorunlu tutulmuştur.",
+    "Muayenesi yaptırılmayan kapsama dahil elektrik sayaçlarının, 31/12/2027 tarihine kadar geçerli muayenesi olan sayaçlarla değiştirilmesi yükümlülüğü getirilmiştir."
+   ],
+   "yururluk": "Yayımı tarihinde yürürlüğe girer; kapsama giren elektrik sayaçlarının muayene veya değişim işlemleri için son tarih 31/12/2027 olarak belirlenmiştir.",
+   "surum": 2
+  },
+  "Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ (No: MSÜGGM – 2026/1) (s. 31)": {
+   "ne_getiriyor": [
+    "Muayene sonucunda reddedilen su, elektrik ve gaz sayaçları için hiçbir ücret talep edilmeyecektir.",
+    "Ek-1'de yer alan tamir ve ayar ücreti tarifesinin, tamir ve ayar istasyonlarında kolayca görülebilecek bir yere asılması zorunludur.",
+    "Tarifede belirtilen ücretlerin üstünde ücret talep eden veya alanlar hakkında 3516 sayılı Kanunun 15 inci maddesinin birinci fıkrasının (g) bendi uyarınca işlem yapılacaktır.",
+    "Su sayaçları için ayar ve parça gerektirmeyen tamir ücretleri anma debisine göre 179 TL ile 250 TL arasında değişmektedir.",
+    "Tek fazlı elektrik sayaçları ayar ücreti 137 TL, üç fazlı sayaçlar ise 179 TL olarak belirlenmiştir.",
+    "Gaz sayaçları ayar ve parça gerektirmeyen tamir ücretleri G6 sınıfı için 195 TL'den başlayıp G10000 ve üstü için 5758 TL'ye kadar çıkmaktadır.",
+    "Ön ödemeli sayaçların tamir ve ayar ücretleri boyama ücretleri hariç yüzde 50 daha fazla alınacaktır.",
+    "Her bir sayaç için kullanılan damga teli ve kurşunu karşılığında işçilik dahil 43 TL ücret alınacaktır."
+   ],
+   "yururluk": "1/1/2027 tarihinde yürürlüğe girer ve 18/12/2025 tarihli ve 33111 sayılı Resmî Gazete’de yayımlanan Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ (Tebliğ No: MSÜGGM – 2025/1) yürürlükten kaldırılmıştır.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-lite-latest",
+ "guncelleme": "2026-12-24T01:48:37+00:00"
+}

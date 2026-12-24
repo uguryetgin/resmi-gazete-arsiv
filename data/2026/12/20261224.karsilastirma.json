@@ -1,0 +1,28 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2023-11-23",
+   "rg_sayi": "32378"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "23/11/2023 tarihli ve 32378 sayılı Resmî Gazete’de yayımlanan Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğine aşağıdaki geçici madde eklenmiştir.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {},
+    "yeni_metin": "GEÇİCİ MADDE 3- (1) Bu maddenin yayımı tarihi itibarıyla kullanımda olan elektrik sayaçlarından 1/1/2016-31/12/2016 tarihleri arasında piyasaya arz edilmiş veya son muayenesi bu tarihler arasında gerçekleştirilmiş olanların 31/12/2027 tarihine kadar muayenelerinin yaptırılması veya geçerli muayenesi olan sayaçlarla değiştirilmesi gerekir.",
+    "talimat_goster": false
+   }
+  ],
+  "baslik": "Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 26,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliği",
+  "ocr": false,
+  "kesilen": 0
+ }
+]
