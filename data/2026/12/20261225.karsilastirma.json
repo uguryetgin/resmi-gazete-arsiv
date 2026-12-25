@@ -1,0 +1,444 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2008-12-05",
+   "rg_sayi": "27075",
+   "mevzuatId": "110598",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13594&MevzuatTur=7&MevzuatTertip=5",
+   "ad": "BİNALARDA ENERJİ PERFORMANSI YÖNETMELİĞİ"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "5/12/2008 tarihli ve 27075 sayılı Resmî Gazete’de yayımlanan Binalarda Enerji Performansı Yönetmeliğinin 5 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "5",
+     "fikra": 1
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "5",
+     "fikra": 1
+    },
+    "yeni_metin": "(1) Yeni bina tasarımında bu Yönetmelik hükümleri uygulanır. İnşasına başlanmış veya yapımı tamamlanmış binalarda esaslı tadilat yapılması hâlinde; NSEB’e ilişkin hususlar bakımından, bu Yönetmeliğin ilk yapı ruhsatının alındığı tarihte yürürlükte bulunan hükümleri, diğer hususlar bakımından ise bu Yönetmeliğin tadilat ruhsatının veya yeniden yapı ruhsatının alındığı tarihte yürürlükte bulunan hükümleri uygulanır. Bu binalar için, enerji verimliliği bakımından esaslı tadilat kapsamına giren herhangi bir değişiklik yapılmaksızın yeniden yapı ruhsatı düzenlenmesi hâlinde, bu Yönetmeliğin ilk …",
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+    "eski_metin": "(1) (Değişik:RG-24/6/2025-32936) Yeni bina tasarımında ve mevcut binaların esaslı tadilat kapsamında yapılacak uygulamalarında binanın özelliklerine göre bu Yönetmelikte öngörülen esaslar göz önüne alınır."
+   }
+  ],
+  "baslik": "Binalarda Enerji Performansı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 40,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Binalarda Enerji Performansı Yönetmeliği",
+  "ocr": false,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2021-01-07",
+   "rg_sayi": "31357",
+   "mevzuatId": "107026",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=36216&MevzuatTur=9&MevzuatTertip=5",
+   "ad": "ENERJİ KİMLİK BELGESİ UZMANLARININ EĞİTİM VE DENETİMLERİNE DAİR TEBLİĞ"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "7/1/2021 tarihli ve 31357 sayılı Resmî Gazete’de yayımlanan Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğin 3 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiş ve aynı fıkranın (f) bendinde yer alan “İl müdürlüklerinde” ibaresinden sonra gelmek üzere “EKB uzmanı olma şartlarını haiz personel arasından görevlendirilen ve” ibaresi eklenmiştir.",
+    "birim": {
+     "madde": "3",
+     "fikra": 1,
+     "bent": "a"
+    },
+    "coklu": true,
+    "turler": [
+     "ibare",
+     "ibare-ekleme",
+     "ekleme"
+    ],
+    "ibareler": [
+     {
+      "eski": "Çevre ve Şehircilik",
+      "yeni": "Çevre, Şehircilik ve İklim Değişikliği",
+      "birimler": [
+       {
+        "madde": "3",
+        "fikra": 1,
+        "bent": "a"
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "a) Bakanlık: Çevre ve Şehircilik Bakanlığını,…",
+      "kaynaktaki": null
+     }
+    ],
+    "eklenen_ibareler": [
+     {
+      "yer": "İl müdürlüklerinde",
+      "eklenen": "EKB uzmanı olma şartlarını haiz personel arasından görevlendirilen ve"
+     }
+    ],
+    "ekleme_birim": {
+     "madde": "3",
+     "fikra": 1,
+     "bent": "f"
+    },
+    "talimat_goster": true
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Tebliğin 4 üncü maddesinin başlığı “EKB uzmanı eğiticileri, EKB uzmanları ve EKB vermeye yetkili kuruluşlar” şeklinde değiştirilmiş, dördüncü fıkrasına aşağıdaki cümle eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "birim": {
+     "madde": "4"
+    },
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {
+     "madde": "4",
+     "fikra": 4
+    },
+    "yeni_metin": "Bakanlık bu eğitimleri, katılımcı sayısına ilişkin sınırlamaya tabi olmaksızın yüz yüze, uzaktan veya karma yöntemle düzenleyebilir.” “(12) EKB vermeye yetkili kuruluşlar; unvan, adres ve faaliyetin sona ermesi gibi kuruluş bilgilerinde meydana gelen değişiklikleri en geç bir ay içerisinde Bakanlığa bildirir.",
+    "talimat_goster": true
+   },
+   {
+    "madde": 3,
+    "talimat": "Aynı Tebliğin 5 inci maddesinin dördüncü fıkrasının (b) bendinde yer alan “tarihi ile ilgili bilgileri” ibaresinden sonra gelmek üzere “Ek-4’te yer alan eğitim bildirim formu ile” ibaresi eklenmiştir.",
+    "birim": {
+     "madde": "5",
+     "fikra": 4,
+     "bent": "b"
+    },
+    "coklu": false,
+    "turler": [
+     "ibare-ekleme",
+     "ekleme"
+    ],
+    "eklenen_ibareler": [
+     {
+      "yer": "tarihi ile ilgili bilgileri",
+      "eklenen": "Ek-4’te yer alan eğitim bildirim formu ile"
+     }
+    ],
+    "ekleme_birim": {
+     "madde": "5",
+     "fikra": 4,
+     "bent": "b"
+    },
+    "talimat_goster": false
+   },
+   {
+    "madde": 4,
+    "talimat": "Aynı Tebliğin 6 ncı maddesinin üçüncü fıkrasında yer alan “katılımcı sayısı 25’i aşmayacak şekilde ve” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiş, sekizinci fıkrasında yer alan “Bakanlığın onayı alınmak suretiyle” ibaresinden sonra gelmek üzere “eğitici kuruluşlarca düzenlenen” ibaresi eklenmiştir.",
+    "birim": {
+     "madde": "6",
+     "fikra": 3
+    },
+    "coklu": false,
+    "turler": [
+     "ibare-kaldirma",
+     "ibare-ekleme",
+     "ekleme"
+    ],
+    "kaldirilan_ibareler": [
+     "katılımcı sayısı 25’i aşmayacak şekilde ve"
+    ],
+    "eklenen_ibareler": [
+     {
+      "yer": "Bakanlığın onayı alınmak suretiyle",
+      "eklenen": "eğitici kuruluşlarca düzenlenen"
+     }
+    ],
+    "ekleme_birim": {
+     "madde": "6",
+     "fikra": 3
+    },
+    "yeni_metin": "Eğitici kuruluşlarca düzenlenen eğitimlerde her eğitimde en az iki eğitici görevlendirilir ve katılımcı sayısı otuzu geçemez; en az üç eğitici görevlendirilmesi halinde katılımcı sayısı kırk beşe kadar artırılabilir.",
+    "talimat_goster": true
+   },
+   {
+    "madde": 5,
+    "talimat": "Aynı Tebliğin 7 nci maddesinin yedinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "birim": {
+     "madde": "7",
+     "fikra": 7
+    },
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {
+     "madde": "7",
+     "fikra": 7
+    },
+    "yeni_metin": "Bu bildirim, altıncı fıkrada belirtilen itiraz süresinin dolmasını, itiraz yapılması halinde ise itirazın sonuçlandırılmasını müteakip en geç on iş günü içerisinde yapılır.",
+    "talimat_goster": false
+   },
+   {
+    "madde": 6,
+    "talimat": "Aynı Tebliğin 10 uncu maddesinin ikinci fıkrasında yer alan “bir önceki yılın” ibaresi “bir önceki yılda o ilde düzenlenen” şeklinde değiştirilmiştir.",
+    "birim": {
+     "madde": "10",
+     "fikra": 2
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "bir önceki yılın",
+      "yeni": "bir önceki yılda o ilde düzenlenen",
+      "birimler": [
+       {
+        "madde": "10",
+        "fikra": 2
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "(2) İl müdürlüğü denetçileri, her ay rastgele seçilecek 2 3 ila 20 adet arasında olmak üzere, Bakanlık tarafından BEP-TR'de yayımlanan bir önceki yılın EKB sayısının %1'inin tam sayıya yuvarlanması ile bulunan sayıda EKB üzerinden denetim yapar. Ayrıca, varsa şikâyet üzerine de denetim yapar.…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": false
+   },
+   {
+    "madde": 7,
+    "talimat": "Aynı Tebliğin 12 nci maddesinin üçüncü fıkrasında yer alan “Komisyon tarafından alınan kararlara itirazlar” ibaresinden sonra gelmek üzere “kararın bildirildiği tarihten itibaren altmış gün içerisinde” ibaresi eklenmiş, aynı maddenin dördüncü fıkrasında yer alan “İl müdürlüklerince verilen kararlara” ibaresinden sonra gelmek üzere “bu kararların bildirildiği tarihten itibaren altmış gün içerisinde yapılan” ibaresi eklenmiştir.",
+    "birim": {
+     "madde": "12",
+     "fikra": 3
+    },
+    "coklu": false,
+    "turler": [
+     "ibare-ekleme",
+     "ekleme"
+    ],
+    "eklenen_ibareler": [
+     {
+      "yer": "Komisyon tarafından alınan kararlara itirazlar",
+      "eklenen": "kararın bildirildiği tarihten itibaren altmış gün içerisinde"
+     },
+     {
+      "yer": "İl müdürlüklerince verilen kararlara",
+      "eklenen": "bu kararların bildirildiği tarihten itibaren altmış gün içerisinde yapılan"
+     }
+    ],
+    "ekleme_birim": {
+     "madde": "12",
+     "fikra": 3
+    },
+    "talimat_goster": false
+   },
+   {
+    "madde": 8,
+    "talimat": "Aynı Tebliğin 15 inci maddesinin birinci fıkrasında yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiştir.",
+    "birim": {
+     "madde": "15",
+     "fikra": 1
+    },
+    "coklu": false,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "Çevre ve Şehircilik",
+      "yeni": "Çevre, Şehircilik ve İklim Değişikliği",
+      "birimler": [
+       {
+        "madde": "15",
+        "fikra": 1
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "(1) Bu Tebliğ hükümlerini Çevre ve Şehircilik Bakanı yürütür. Ekleri için tıklayınız. | Yönetmeliğin Yayımlandığı Resmî Gazete'nin | Tarihi | Sayısı | 7/1/2021 | 31357 | Yönetmelikte Değişiklik Yapan Yönet…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": false
+   }
+  ],
+  "baslik": "Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+  "sayfa": 52,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğ",
+  "ocr": true,
+  "kesilen": 1
+ },
+ {
+  "temel": {
+   "rg_tarih": "2026-11-24",
+   "rg_sayi": "33440"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "(1) Bu Tebliğin amacı, 18/4/2001 tarihli ve 4646 sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu maddesinde düzenlenmiş olan idari para cezalarının 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir. Dayanak",
+    "birim": {
+     "madde": "9"
+    },
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 2,
+    "talimat": "(1) Bu Tebliğ, 4646 sayılı Kanunun 9 uncu maddesine ve 30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanununun 17 nci maddesinin yedinci fıkrasına dayanılarak hazırlanmıştır. İdari para cezası tutarları",
+    "birim": {
+     "madde": "9"
+    },
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 3,
+    "talimat": "(1) 4646 sayılı Kanunun 9 uncu maddesi uyarınca 2027 yılında uygulanacak idari para cezaları aşağıdaki şekilde belirlenmiştir. Yürürlük",
+    "birim": {
+     "madde": "9"
+    },
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
+  "sayfa": 61,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
+  "ocr": false,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2026-11-24",
+   "rg_sayi": "33440"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "(1) Bu Tebliğin amacı, 2/3/2005 tarihli ve 5307 sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanunun 16 ncı maddesinde düzenlenmiş olan idari para cezalarının alt ve üst limitlerinin, 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir. Dayanak",
+    "birim": {
+     "madde": "16"
+    },
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 2,
+    "talimat": "(1) Bu Tebliğ, 5307 sayılı Kanunun 16 ncı maddesine ve 30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanununun 17 nci maddesinin yedinci fıkrasına dayanılarak hazırlanmıştır. İdari para cezası tutarları",
+    "birim": {
+     "madde": "16"
+    },
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 3,
+    "talimat": "(1) 5307 sayılı Kanunun 16 ncı maddesi uyarınca uygulanacak idari para cezaları aşağıdaki şekilde belirlenmiştir. Yürürlük",
+    "birim": {
+     "madde": "16"
+    },
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "5307 Sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanunun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
+  "sayfa": 63,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "5307 Sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanunu",
+  "ocr": false,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2010-05-09",
+   "rg_sayi": "27576"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "9/5/2010 tarihli ve 27576 sayılı Resmî Gazete’de yayımlanan Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatın “I. TEHLİKELİ MADDELER ZORUNLU MALİ SORUMLULUK SİGORTASI - TEHLİ- KELİ ATIK ZORUNLU MALİ SORUMLULUK SİGORTASI” başlıklı maddesinin “A. Tarife” başlıklı fıkrasının 1 numaralı bendi aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {},
+    "talimat_goster": false
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Tarife ve Talimatın “II. TÜP GAZ ZORUNLU MALİ SORUMLU- LUK SİGORTASI” başlıklı maddesinin “A. Tarife” başlıklı fıkrasının 1 numaralı bendi aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {},
+    "talimat_goster": false
+   },
+   {
+    "madde": 3,
+    "talimat": "Aynı Tarife ve Talimatın “III. ORTAK HÜKÜMLER” başlıklı maddesine aşağıdaki fıkra eklenmiştir.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {},
+    "yeni_metin": "3. Bu Tarife ve Talimat ile belirlenen teminat tutarları ve satış hasılatı/kullanım tutarları, bir sonraki yıl için her yılın Aralık ayında Türkiye İstatistik Kurumu tarafından açıklanan tüketici fiyat endeksinin yıllık (bir önceki yılın aynı ayına göre) değişim oranı esas alınmak suretiyle artırılır. Açıklanan oranın sıfırın altında olması durumunda, söz konusu oran sıfır olarak dikkate alınır. Hesaplamalar sonucunda bulunacak tutarlar 1.000 TL katlarına iblağ edilir.",
+    "talimat_goster": false
+   },
+   {
+    "madde": 4,
+    "talimat": "Aynı Tarife ve Talimatın EK’i yürürlükten kaldırılmıştır.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 6,
+    "talimat": "Bu Tarife ve Talimat hükümlerini Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanı yürütür.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat",
+  "sayfa": 65,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimat",
+  "ocr": false,
+  "kesilen": 0
+ }
+]
