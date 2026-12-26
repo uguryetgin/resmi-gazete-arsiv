@@ -1,0 +1,59 @@
+{
+ "Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/442) (s. 4)": {
+  "dosya": "20261226-s4.pdf",
+  "ilk": 4,
+  "son": 5,
+  "isaret": []
+ },
+ "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi (s. 16)": {
+  "dosya": "20261226-s16.pdf",
+  "ilk": 16,
+  "son": 17,
+  "isaret": [
+   [
+    0.2017,
+    0.1181,
+    0.5949,
+    0.016
+   ]
+  ]
+ },
+ "Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi (s. 18)": {
+  "dosya": "20261226-s18.pdf",
+  "ilk": 18,
+  "son": 18,
+  "isaret": [
+   [
+    0.2855,
+    0.084,
+    0.4274,
+    0.0128
+   ],
+   [
+    0.3521,
+    0.1106,
+    0.294,
+    0.0138
+   ]
+  ]
+ },
+ "Hukuk Muhakemeleri Kanunu Tanık Ücret Tarifesi (s. 19)": {
+  "dosya": "20261226-s19.pdf",
+  "ilk": 19,
+  "son": 19,
+  "isaret": [
+   [
+    0.2855,
+    0.0894,
+    0.4274,
+    0.0128
+   ],
+   [
+    0.3538,
+    0.1202,
+    0.2906,
+    0.0138
+   ]
+  ]
+ }
+}
