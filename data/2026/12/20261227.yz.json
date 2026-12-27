@@ -1,0 +1,35 @@
+{
+ "kalemler": {
+  "Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15143 (1-227) Sayılı Kararları (s. 14)": {
+   "ne_getiriyor": [
+    "Enerji Piyasası Düzenleme Kurulu, 25/7/2024 tarihli ve 32612 sayılı Resmî Gazete'de yayımlanan Yönetmelik'in 16'ncı maddesinin birinci fıkrası uyarınca çeşitli organize sanayi ve endüstri bölgelerinin 2027 yılı dağıtım sistemi kullanım bedellerini onaylamıştır.",
+    "Adana Hacı Sabancı OSB için sanayi tüketicileri, sanayi harici tüketiciler ve lisanslı üreticilere yönelik 2027 yılı dağıtım sistemi kullanım ve güç/aşım bedelleri ile emreamade kapasite bedeli belirlenmiştir.",
+    "Adıyaman Besni, Kahta ve Adıyaman OSB'lerinin 2027 yılı yatırımcı dağıtım sistemi kullanım bedelleri ile ilgili güç ve kapasite bedelleri onaylanmıştır.",
+    "Afyonkarahisar OSB, Akçakoca Demir Çelik İhtisas OSB, Akhisar OSB ve Akhisar Zeytin ve Zeytinyağı Türevleri İhtisas OSB'nin 2027 yılı elektrik dağıtım sistemi kullanım bedelleri tespit edilmiştir.",
+    "Aksaray, Akşehir, Aliağa Kimya İhtisas ve Karma, Amasya, Amasya-Merzifon ve Anadolu OSB'lerinin 2027 yılı için geçerli olacak dağıtım sistemi kullanım ve güç bedelleri onaylanmıştır.",
+    "Ankara Dökümcüler İhtisas OSB, Ankara İvedik ve Ankara Sanayi Odası 1. OSB'lerinin yatırımcıları için 2027 yılı dağıtım sistemi kullanım bedelleri ve ilgili tarifeleri belirlenmiştir.",
+    "Demirağ OSB'nin 2027 yılı için sanayi tüketicileri, sanayi harici tüketiciler ve lisanslı üreticilere uygulanacak dağıtım sistemi kullanım, güç ve kapasite bedelleri onaylanmıştır."
+   ],
+   "yururluk": "metinde belirtilmemiş",
+   "surum": 2
+  },
+  "Enerji Piyasası Düzenleme Kurulunun 24/12/2026 Tarihli ve 15162, 15170, 15174, 15175, 15176, 15177, 15178, 15179, 15180, 15181, 15182, 15186 ve 15187 Sayılı Kararları (s. 241)": {
+   "ne_getiriyor": [
+    "2027 yılı için serbest tüketici limiti 300 kWh olarak belirlenmiştir.",
+    "BOTAŞ'ın 2027 yılı gelir tavanı 37.566.893.649 TL olarak onaylanmış; iletim kapasite ve hizmet bedeli üst sınırları ile ilgili hesaplama esasları düzenlenmiştir.",
+    "Elektrik piyasasında 2027 yılında uygulanacak önlisans, lisans alma, yenileme, tadil, suret çıkarma bedelleri ve 2026 yılı faaliyetleri için ödenecek yıllık lisans bedelleri (kWh başına 0,015 Kr.) tespit edilmiştir.",
+    "Şarj ağı işletmeci lisansı için 2027 yılı lisans alma bedeli 2.447.000,00 TL, tadil bedeli 116.000,00 TL ve suret çıkarma bedeli 26.000,00 TL olarak belirlenmiştir.",
+    "Doğal gaz piyasasında lisans sahibi tüzel kişilerin 2027 yılında ödeyeceği 2026 yılı katılma payı oranı safi satış hasılatının binde beşi (0,0005) olarak kararlaştırılmış, azami tutar 369.429.000 TL ile sınırlandırılmıştır.",
+    "Doğal gaz piyasası 2027 yılı lisans ve sertifika bedelleri ile iç tesisat ve servis hatları sertifikası veren dağıtım şirketlerinin alacağı hizmet bedelleri yeniden düzenlenmiştir.",
+    "Petrol piyasasında faaliyet gösteren rafinerici, işleme, dağıtıcı, iletim ve depolama gibi lisans sahiplerinin 2027 yılı katılma payı oranı net satışların binde biri (0,001) olarak belirlenmiş, üst sınır 2.000.000 ABD Dolarının TL karşılığına bağlanmıştır.",
+    "Petrol ve LPG piyasalarında 2027 yılında uygulanacak lisans alma, tadil, süre uzatımı (vize) ve izin bedelleri ayrı ayrı tablolar halinde yeniden tespit edilmiştir.",
+    "Doğugaz Kars Ardahan Doğalgaz Dağıtım A.Ş.'nin 2022-2026 yıllarına ait yatırım tavanları revize edilmiştir.",
+    "Doğugaz Iğdır Doğalgaz Dağıtım A.Ş.'nin 2023-2026 yıllarına ait yatırım ve ilave yatırım tavanları güncellenmiştir."
+   ],
+   "yururluk": "Kararların büyük kısmı 1/1/2027 tarihinde yürürlüğe girer; Doğugaz Kars Ardahan ve Iğdır dağıtım şirketlerine ilişkin revizyon kararları ise Resmî Gazete'de yayımlandığı tarihte yürürlüğe girer.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-lite-latest",
+ "guncelleme": "2026-12-27T01:11:57+00:00"
+}
