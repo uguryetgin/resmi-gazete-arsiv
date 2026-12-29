@@ -1,0 +1,33 @@
+{
+ "kalemler": {
+  "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi (s. 47)": {
+   "ne_getiriyor": [
+    "Tarifede belirlenen ücretlerin altında arabuluculuk ücreti kararlaştırılamayacak, aksine yapılan sözleşme hükümleri geçersiz sayılarak Tarife hükümleri uygulanacaktır.",
+    "İhtiyari arabuluculukta süreç başlamadan önce ücret ve masraf istenebilecek, süreç başlamazsa ücret iade edilmeyecektir; buna karşın dava şartı arabuluculuk sürecinde taraflardan hiçbir şekilde masraf talep edilemeyecektir.",
+    "Birden çok arabulucunun görev yapması halinde; konusu para olmayan işlerde her arabulucuya tam ücret, konusu para olan işlerde ise belirlenen ücretin yüzde elli fazlası arabuluculara eşit paylaştırılarak ödenecektir.",
+    "Tarafın ölümü, iflası, konusuz kalma, feragat, kabul veya kusursuz elverişsizlik hallerinde arabulucu ücretin tamamına hak kazanacak; ancak dava şartında sehven kayıt, mükerrer kayıt veya elverişsizlik sebebiyle sonlandırmalarda ücret ödenmeyecektir.",
+    "Dava şartında taraflara ulaşılamaması, katılım olmaması veya iki saatten az sürede anlaşamama hallerinde iki saatlik ücret Adalet Bakanlığınca ödenecek; iki saati aşan görüşmelerdeki anlaşamama halinde aşan kısım aksi kararlaştırılmadıkça taraflarca eşit karşılanacaktır.",
+    "Kira tespiti ve tahliye talepli uyuşmazlıklarda anlaşma sağlanması halinde ücret; tahliyede bir yıllık kira bedelinin yarısı, kira tespitinde ise tespit edilen bir yıllık kira bedeli farkı üzerinden nispi tarifeye göre hesaplanacaktır.",
+    "İkiden fazla taraflı uyuşmazlıklarda anlaşamama halinde, ulaşılan en fazla on ek taraf dikkate alınarak her ek taraf için 300,00 TL ek taraf ücreti ödenecektir.",
+    "Anlaşma sağlanması halinde arabuluculuk ücreti ilk iki saatlik ücret tutarı olan 6.000,00 TL'nin iki katından az olamayacak; seri uyuşmazlıklarda ise iki saatlik ücretin yüzde elli artırılmış tutarı asgari sınır olacaktır."
+   ],
+   "yururluk": "1/1/2027 tarihinde yürürlüğe girer.",
+   "surum": 2
+  },
+  "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2026/11) (s. 53)": {
+   "ne_getiriyor": [
+    "3907.69.00.00.00 GTİP kodlu polietilen tereftalat cips ithalatında ek mali yükümlülük şeklindeki korunma önleminden muafiyet sağlanması amacıyla tarife kontenjanı kullanım usul ve esasları belirlenmektedir.",
+    "Tarife kontenjanı miktarı her bir dönem için toplam 10.926 ton olarak tespit edilmiş olup, tek bir ülke veya gümrük bölgesi menşeli eşya için dönem başına tahsisat 3.642 tonu aşamaz.",
+    "Başvuruların Bakanlık internet sitesindeki İthalat Belge İşlemleri uygulamasından TPS-0951-İthal Lisansı (Korunma) seçilerek e-imzayla yapılması zorunludur; teknik aksaklıklarda fiziksel başvuru yapılabilir ve bir başvuruda yalnızca tek lisans istenebilir.",
+    "Tarife kontenjanı ilk gelen ilk alır yöntemiyle dağıtılır; bir ithal lisansında verilebilecek kontenjan 20 tonu geçemez ve lisans yalnızca tek bir ülke ya da gümrük bölgesi için düzenlenir.",
+    "Aynı başvuru sahibi adına yeni ithal lisansı verilebilmesi için, son tahsis edilen lisans tarihinden itibaren en az 30 gün geçmesi ve önceki lisansa ait tüm ithalat işlemlerinin bitirilmiş olması gerekir.",
+    "Bakanlıkça elektronik ortamda iletilen 23 haneli lisans bilgileri gümrük beyannamesinin 44 numaralı kutusunda beyan edilir; ithal lisansı devredilemez ve eşya yalnızca lisans geçerlilik süresinde serbest dolaşıma girebilir.",
+    "Gümrük sisteminde kaydı bulunmayan ithalatçılara bildirim yapılır; bildirimi izleyen 5 iş günü içinde sisteme kayıt yaptırıp Bakanlığa bilgi vermeyenlerin başvuruları geçersiz sayılır."
+   ],
+   "yururluk": "13/12/2026 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-latest",
+ "guncelleme": "2026-12-29T04:00:12+00:00"
+}
