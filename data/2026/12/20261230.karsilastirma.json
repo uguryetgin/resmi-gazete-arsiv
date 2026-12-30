@@ -1,0 +1,75 @@
+[
+ {
+  "temel": {
+   "rg_tarih": "2015-12-30",
+   "rg_sayi": "29578",
+   "mevzuatId": "110204",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21333&MevzuatTur=9&MevzuatTertip=5",
+   "ad": "GÜMRÜK MÜŞAVİRLİĞİ VE YETKİLENDİRİLMİŞ GÜMRÜK MÜŞAVİRLİĞİ ASGARİ ÜCRET TARİFESİNE İLİŞKİN TEBLİĞ"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "30/12/2015 tarihli ve 29578 sayılı Resmî Gazete’de yayımlanan Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b) bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde değiştirilmiştir.",
+    "birim": {
+     "madde": "5",
+     "fikra": 1,
+     "bent": "b"
+    },
+    "coklu": true,
+    "turler": [
+     "ibare"
+    ],
+    "ibareler": [
+     {
+      "eski": "% 20",
+      "yeni": "% 15",
+      "birimler": [
+       {
+        "madde": "5",
+        "fikra": 1,
+        "bent": "b"
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "…larının, dış ticaret sermaye şirketlerinin, Yetkilendirilmiş Yükümlü Sertifikası sahibi firmaların ihracat işlemleri için Asgari Ücret Tarifesindeki ücretlerde % 20 oranında indirim uygulanabilir.…",
+      "kaynaktaki": null
+     },
+     {
+      "eski": "26.000",
+      "yeni": "33.800",
+      "birimler": [
+       {
+        "madde": "5",
+        "fikra": 1,
+        "bent": "ç"
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "ç) Ek-1'deki tabloda yer alan İTH-13 hizmet kodu kapsamında toplam müşavirlik ücretinin 78.000 TL'yi; ANT-1 hizmet kodu kapsamında toplam müşavirlik ücretinin 26.000 TL'yi aşması halinde, aşan kısma ait tutar tarafların anlaşmasıyla belirlenir.…",
+      "kaynaktaki": null
+     }
+    ],
+    "talimat_goster": true
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Tebliğin Ek-1 ve Ek-2’si ekteki şekilde değiştirilmiştir.",
+    "birim": {},
+    "coklu": false,
+    "turler": [
+     "diger"
+    ],
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+  "sayfa": 37,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğ",
+  "ocr": true,
+  "kesilen": 0
+ }
+]
