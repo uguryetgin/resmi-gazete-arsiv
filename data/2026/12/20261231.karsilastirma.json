@@ -1,0 +1,303 @@
+[
+ {
+  "temel": null,
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "16/1/2025 tarihli ve 9436 sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Kararın 7 nci maddesinin altıncı fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkra buna göre teselsül ettirilmiştir.",
+    "birim": {
+     "madde": "7",
+     "fikra": 6
+    },
+    "coklu": false,
+    "turler": [
+     "ekleme"
+    ],
+    "ekleme_birim": {
+     "madde": "7",
+     "fikra": 6
+    },
+    "yeni_metin": "(7) Bu Karar kapsamında kullandırılacak krediler için Banka ve ESKKK'ler tarafından, bloke, bloke sermaye ve risk payı kesintileri hariç olmak üzere, tahsil edilebilecek diğer her türlü kesinti, ücret ve komisyonların toplamı, kullandırılan kredi tutarının 962”sini aşmamak üzere Bakanlık tarafından belirlenir. Bloke, bloke sermaye ve risk payı kesintileri ise hâlihazırda uygulanan oranlar üzerinden uygulanmaya devam olunur. Bakanlık bu oranları ayrıca belirlemeye yetkilidir.",
+    "talimat_goster": true
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Kararın 8 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "8",
+     "fikra": 3
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "8",
+     "fikra": 3
+    },
+    "yeni_metin": "(3) Esnaf ve sanatkârların 1/1/2027-31/12/2027 tarihleri arasında (bu tarihler dâhil) kullanacakları işletme kredilerinde aşağıdaki bentlerden biri uygulanır, a) Kredi tutarının en az “533'ünün sarf edileceği harcama bildirilir ve e-fatura ve/veya fatura kayıt sistemi üzerinden oluşturulan fatura ile belgelendirilir. Söz konusu kredi tutarı, esnaf ve sanafkârın finansman ihtiyacına yönelik yapılan harcamaları gösterir faturanın iptal süresinin dolduğu günün sonunda üçüncü kişilere (esnaf ve sanatkârların alacaklılarına) transfer edilmek suretiyle kullandırılır. b) Kredi tutarının en az …",
+    "talimat_goster": false
+   }
+  ],
+  "baslik": "Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12192)",
+  "sayfa": 192,
+  "alan": "Ekonomi ve Finans",
+  "temel_baslik": "Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Karar",
+  "ocr": true,
+  "kesilen": 0
+ },
+ {
+  "temel": {
+   "rg_tarih": "2020-12-29",
+   "rg_sayi": "31349",
+   "mevzuatId": "104860",
+   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=36119&MevzuatTur=7&MevzuatTertip=5",
+   "ad": "ELEKTRİK DAĞITIM ŞİRKETLERİNİN SATIN ALMA VE SATIŞ İŞLEMLERİ UYGULAMA YÖNETMELİĞİ"
+  },
+  "degisiklikler": [
+   {
+    "madde": 1,
+    "talimat": "29/12/2020 tarihli ve 31349 sayılı Resmî Gazete’de yayımlanan Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğinin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "2"
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "2"
+    },
+    "yeni_metin": "MADDE 2- (1) Bu Yönetmelik; 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununa tabi olmayan elektrik dağıtım şirketlerinin dağıtım faaliyeti kapsamında gerçekleştirecekleri yapım işleri, mal ve hizmet alımı ile varlık satışı işlerine esas yapılacak satın alma, satma ile ihale süreç ve işlemlerini kapsar. (2) Bu Yönetmelik; elektrik dağıtım şirketlerinin dağıtım faaliyeti kapsamında veya dağıtım faaliyeti ile birlikte yürüttüğü aşağıdaki faaliyetleri kapsamaz: a) Elektrik, su, doğal gaz, toplantı organizasyonu, eğitim, konaklama, ulaşım, sağlık giderleri, reklam verme hizmet alımı, bağımsız …",
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+    "eski_metin": "MADDE 2 – (1) Bu Yönetmelik; 4/1/2002 tarihli ve 4374 sayılı Kamu İhale Kanununa tabi olmayan elektrik dağıtım şirketlerinin dağıtım faaliyeti kapsamında gerçekleştirecekleri yapım işleri, mal ve hizmet alımı ile varlık satışı işlerine esas yapılacak satın alma, satma ile ihale süreç ve işlemlerini kapsar. (2) Bu Yönetmelik; elektrik dağıtım şirketlerinin dağıtım faaliyeti kapsamında veya dağıtım faaliyeti ile birlikte yürüttüğü; a) Elektrik, su, doğal gaz, toplantı organizasyonu, eğitim, konaklama, ulaşım, sağlık giderleri, reklam, bağımsız denetim hizmetleri, mali müşavirlik, tesis …",
+    "fark": [
+     [
+      "tarihli ve 4374",
+      "tarihli ve 4734"
+     ],
+     [
+      "birlikte yürüttüğü;",
+      "birlikte yürüttüğü aşağıdaki faaliyetleri kapsamaz:"
+     ],
+     [
+      "giderleri, reklam,",
+      "giderleri, reklam verme hizmet alımı,"
+     ],
+     [
+      "mali müşavirlik, tesis varlıklarının güvence altına alınması",
+      "mali müşavirlik, Türkiye Elektrik Dağıtım A.Ş.'nin ilgili mevzuatı"
+     ],
+     [
+      "b) Ar-Ge projeleri",
+      "b) Ar-Ge bütçesi"
+     ],
+     [
+      "dikkate alınarak 250.000",
+      "dikkate alınarak 300.000"
+     ],
+     [
+      "alımı işlerini, kapsamaz.",
+      "alımı işlerini. ç) Ar-Ge projesi olarak kabul edilen projelerden proje sonuç raporunda başarılı ve faydalı olduğu değerlendirilen projelerin yaygınlaştırılması …"
+     ]
+    ]
+   },
+   {
+    "madde": 2,
+    "talimat": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (bb), (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "birim": {
+     "madde": "4",
+     "fikra": 1
+    },
+    "coklu": true,
+    "turler": [
+     "yeniden",
+     "ekleme"
+    ],
+    "yeniden_birim": {},
+    "ekleme_birim": {
+     "madde": "4",
+     "fikra": 1
+    },
+    "yeni_metin": "bb) Yerli katkı oranı: 25/1/2025 tarihli ve 32793 sayılı Resmî Gazete’de yayımlanan Yerli Malı Tebliği (SGM-2024/10) ile belirlenen formülle hesaplanarak bulunan oranı, cc) Yerli malı: Yerli Malı Tebliği (SGM-2024/10) ile belirlenen kriterlere uygun mamulü, çç) Yerli malı belgesi: Yerli Malı Tebliği (SGM-2024/10) uyarınca alınan, istekliler tarafından teklif edilen malın yerli malı olduğunu gösteren belgeyi,” “ee) Milli Akıllı Sayaç Sistemi (MASS): Elektrik dağıtım sisteminde kullanılan sayaç ve/veya uç birim ile merkezi haberleşme yazılımı arasında haberleşme protokolü çerçevesinde uzaktan …",
+    "talimat_goster": true
+   },
+   {
+    "madde": 3,
+    "talimat": "Aynı Yönetmeliğin 5 inci maddesinin ikinci, dördüncü ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "5"
+    },
+    "coklu": true,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "5",
+     "fikra": 6
+    },
+    "yeni_metin": "(2) Tek bir sözleşmeye bağlanacak olan işlerin üst limit tutarı, her bir sözleşme yılı için uygulama dönemine ait ilk onaylı yatırım planında yer alan yıllık yatırım tavanının %10’unu aşamaz. Sözleşme süresinin bir yıldan fazla olması halinde üst limit tutarı, on ikiye bölünerek sözleşme süresinin denk geldiği ay sayısı ile çarpılarak üst limit hesaplanır. Bir aydan kısa süreler tam ay olarak dikkate alınır. Yabancı para birimi ile imzalanan sözleşmeler için sözleşmenin imzalandığı tarihte geçerli olan Türkiye Cumhuriyet Merkez Bankasınca ilan edilen döviz satış kuru baz alınır. Şebeke …",
+    "talimat_goster": true
+   },
+   {
+    "madde": 4,
+    "talimat": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “Tesis varlıklarının güvence altına alınması” ibaresi “Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı” şeklinde, beşinci fıkrasının (d) bendinde yer alan “ikiden” ibaresi “birden” şeklinde değiştirilmiş, aynı maddenin dördüncü fıkrası ve altıncı fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "6",
+     "fikra": 2
+    },
+    "coklu": true,
+    "turler": [
+     "ibare",
+     "yeniden"
+    ],
+    "ibareler": [
+     {
+      "eski": "Tesis varlıklarının güvence altına alınması",
+      "yeni": "Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı",
+      "birimler": [
+       {
+        "madde": "6",
+        "fikra": 2
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "(2) Açık ihale; bütün isteklilerin teklif verebildiği, ihaleden en az yedi iş günü öncesinden ilan edilen usuldür. Tüm işlerde bu metot kullanılabilir. Tesis varlıklarının güvence altına alınması kapsamındaki sigorta poliçesi alımları, çerçeve anlaşma yapılmasına yönelik ihaleler ve varlık satışları açık ihale usulü ile yapılır.…",
+      "kaynaktaki": null
+     },
+     {
+      "eski": "ikiden",
+      "yeni": "birden",
+      "birimler": [
+       {
+        "madde": "6",
+        "fikra": 5,
+        "bent": "d"
+       }
+      ],
+      "cogul": false,
+      "baglam_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+      "baglam": "d) Teklifin ikiden fazla olması halinde işin niteliğine göre rekabeti engellemeyecek şekilde, bu Yönetmeliğe uygun olarak belirlenen ve ihale dokümanı ile davet mektubunda belirt…",
+      "kaynaktaki": null
+     }
+    ],
+    "yeniden_birim": {
+     "madde": "6",
+     "fikra": 6,
+     "bent": "ç"
+    },
+    "yeni_metin": "(4) İlan yapılmaksızın tekliflerin hazırlanması için yeterli süre tanınmak suretiyle davet edilecek istekli ile dağıtım şirketinin ihtiyaçlarını en uygun şekilde karşılamak amacıyla teknik şartlar ve fiyat üzerinde görüşme yapılarak; a) İhtiyacın sadece gerçek veya tüzel, tek kişi tarafından karşılanabileceğinin tespit edilmesi halinde, b) Tek bir gerçek veya tüzel kişinin ihtiyaç ile ilgili özel bir hakka sahip olması durumunda, c) Mevcut mal, ekipman, teknoloji veya hizmetlerle uyumun ve standardizasyonunun sağlanması için ihtiyaç duyulan yedek parça, malzeme veya hizmetin ilk alım …",
+    "talimat_goster": true
+   },
+   {
+    "madde": 5,
+    "talimat": "Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "7",
+     "fikra": 3
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "7",
+     "fikra": 3
+    },
+    "yeni_metin": "(3) Aday, istekliler ve ihale dokümanı alanlara yapılacak her türlü bildirim ve tebligatların öncelikle kayıtlı elektronik posta ile yapılması esastır. Bu şekilde bildirim yapılamaması halinde imza karşılığı elden veya iadeli taahhütlü mektup ile tebliğ işlemi gerçekleştirilir.",
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+    "eski_metin": "(3) Aday, istekliler ve ihale dokümanı alanlara yapılacak her türlü bildirim ve tebligatlarda aşağıdaki yöntemlerden birinin kullanılması zorunludur: a) İmza karşılığı elden. b) İadeli taahhütlü mektup. c) Kayıtlı elektronik posta.",
+    "fark": [
+     [
+      "bildirim ve tebligatlarda aşağıdaki yöntemlerden birinin kullanılması zorunludur: a)",
+      "bildirim ve tebligatların öncelikle kayıtlı elektronik posta ile yapılması esastır. Bu şekilde bildirim yapılamaması halinde"
+     ],
+     [
+      "karşılığı elden. b)",
+      "karşılığı elden veya"
+     ],
+     [
+      "taahhütlü mektup. c) Kayıtlı elektronik posta.",
+      "taahhütlü mektup ile tebliğ işlemi gerçekleştirilir."
+     ]
+    ]
+   },
+   {
+    "madde": 6,
+    "talimat": "Aynı Yönetmeliğin 8 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "8",
+     "fikra": 3
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "8",
+     "fikra": 3
+    },
+    "yeni_metin": "(3) İhale veya ön yeterlik ilanında, yerli malı teklif eden yerli istekliler lehine fiyat avantajı uygulanacağı ve oranı belirtilir.",
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+    "eski_metin": "(3) İhale veya ön yeterlik ilanında, yerli malı teklif eden yerli istekliler lehine fiyat avantajı uygulanıp uygulanmayacağı, uygulanacak ise oranı belirtilir.",
+    "fark": [
+     [
+      "fiyat avantajı uygulanıp uygulanmayacağı, uygulanacak ise",
+      "fiyat avantajı uygulanacağı ve"
+     ]
+    ]
+   },
+   {
+    "madde": 7,
+    "talimat": "Aynı Yönetmeliğin 9 uncu maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "9",
+     "fikra": 6
+    },
+    "coklu": false,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {
+     "madde": "9",
+     "fikra": 6
+    },
+    "yeni_metin": "(6) Yalnızca yerli isteklilerin katılabileceğine yönelik düzenleme yapılan ihalelerde, yalnızca yerli isteklilerin katılabileceğine; yerli malı teklif eden yerli isteklilere avantaj sağlanan ihalelerde ise, yerli malı teklif edenler lehine tanınan fiyat avantajı oranı, fiyat avantajının nasıl uygulanacağı ve benzeri hususlara ihale ilanında veya davet mektubunda ve ihale dokümanında yer verilir.",
+    "talimat_goster": false,
+    "onceki_kaynak": "mevzuat.gov.tr (değişiklikten önceki güncel metin)",
+    "eski_metin": "(6) Yalnızca yerli isteklilerin katılabileceğine yönelik düzenleme yapılan ihalelerde, yalnızca yerli isteklilerin katılabileceğine; yerli malı teklif eden yerli isteklilere avantaj sağlanan ihalelerde ise, yerli malı teklif edenler lehine tanınan fiyat avantajı oranı, fiyat avantajının nasıl uygulanacağı ve benzeri hususlara ihale ilanında ve ihale dokümanında yer verilir. Kısa liste adaylarının değerlendirilmesi",
+    "fark": [
+     [
+      "ihale ilanında",
+      "ihale ilanında veya davet mektubunda"
+     ]
+    ],
+    "fark_kuyruk": true
+   },
+   {
+    "madde": 8,
+    "talimat": "Aynı Yönetmeliğin 11 inci maddesinin başlığı “İhalelerde yerli istekli ve yerli malı avantajı uygulaması” şeklinde, aynı maddenin üçüncü fıkrasının (a) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "birim": {
+     "madde": "11"
+    },
+    "coklu": true,
+    "turler": [
+     "yeniden"
+    ],
+    "yeniden_birim": {},
+    "yeni_metin": "a) İsteklilerce teklif edilen malın yerli malı olduğu, yerli malı belgesi ile belgelendirilir. Yerli malı belgesi ve yerli katkı oranlarına ilişkin uygulamalar ve düzenlemelerde Yerli Malı Tebliği (SGM-2024/10) hükümleri esas alınır.” “ç) Yerli malı olduğuna yönelik belgeleri sunmayan veya öngörülen yerli malı ve yerli istekli şartlarını sağlamayan isteklinin teklifi değerlendirme dışı bırakılamaz, istekli yalnızca avantajdan yararlandırılmaz.",
+    "talimat_goster": true
+   }
+  ],
+  "baslik": "Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+  "sayfa": 220,
+  "alan": "Enerji Piyasaları",
+  "temel_baslik": "Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliği",
+  "ocr": false,
+  "kesilen": 6
+ }
+]
