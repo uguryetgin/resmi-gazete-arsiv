@@ -1,0 +1,17 @@
+{
+ "kalemler": {
+  "Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrüt Faiz Oranı ve Alacağın Tahsili Masrafları İçin Talep Edilebilecek Asgari Giderim Tutarı Hakkında Tebliğ (s. 10)": {
+   "ne_getiriyor": [
+    "Mal ve hizmet tedarikinde alacaklıya yapılan geç ödemelerde sözleşmede temerrüt faiz oranının öngörülmediği haller kapsama alınmıştır.",
+    "Sözleşmede yer alan temerrüt faizi hükümlerinin geçersiz olduğu haller de düzenleme kapsamına dahil edilmiştir.",
+    "Kapsam dahilindeki geç ödemelerde uygulanacak temerrüt faiz oranı yıllık yüzde 41,00 olarak tespit edilmiştir.",
+    "Alacağın tahsili masrafları için talep edilebilecek asgari giderim tutarı 2.190,00 Türk lirası olarak belirlenmiştir.",
+    "Belirlenen yıllık faiz oranı ve asgari giderim tutarının 1/1/2027 tarihinden itibaren geçerli olacağı hüküm altına alınmıştır."
+   ],
+   "yururluk": "1/1/2027 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+   "surum": 2
+  }
+ },
+ "model": "gemini-flash-latest",
+ "guncelleme": "2027-01-02T02:14:03+00:00"
+}
